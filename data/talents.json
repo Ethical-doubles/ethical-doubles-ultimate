@@ -1,0 +1,41 @@
+[
+  {
+    "id": "aisha",
+    "name": "Aisha",
+    "role": "Narrator",
+    "description": "Warm & professional; great for explainers and guides.",
+    "languages": [
+      "English"
+    ],
+    "country": "South Africa",
+    "accent": "South African English",
+    "image": "/avatars/aisha.svg",
+    "demo": "/voice-demos/aisha.mp3"
+  },
+  {
+    "id": "james",
+    "name": "James",
+    "role": "Commercial",
+    "description": "Confident British tone, perfect for ads and promos.",
+    "languages": [
+      "English"
+    ],
+    "country": "United Kingdom",
+    "accent": "British RP",
+    "image": "/avatars/james.svg",
+    "demo": "/voice-demos/james.mp3"
+  },
+  {
+    "id": "priya",
+    "name": "Priya",
+    "role": "E-Learning",
+    "description": "Clear Indian English, patient and engaging for training.",
+    "languages": [
+      "English"
+    ],
+    "country": "India",
+    "accent": "Indian English",
+    "image": "/avatars/priya.svg",
+    "demo": "/voice-demos/priya.mp3"
+  }
+]
